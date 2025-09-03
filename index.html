@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Média </title>
+    <link rel="stylesheet" href="propriedades/css/style.css">
+</head>
+<body>
+    <div class= "container">
+        <div class="Titulo">
+            <h1> Calculadora de Média Escolar</h1>
+            <img src="propriedades/img/calculadora.png" alt="Calculadora" class="calculadora">
+        </div>
+
+        <div class="valores">
+            <input type="number" class="input1" id="valor1" placeholder="Insira sua 1º Média">
+            <input type="number" class="input2" id="valor2" placeholder="Insira sua 2º Média">
+            <input type="number" class="input3" id="valor3" placeholder="Insira sua 3º Média">
+            <input type="number" class="input4" id="valor4" placeholder="Insira sua 4º Média">
+        </div>
+
+        <div class="Resultado">
+            <p class="ValorMedia" id="MediaTotal"></p>
+        </div>
+        
+        <div class="aprovado" id="Aprovado">
+            <img src="propriedades/img/aprovado.jpeg" alt="Aprovado">
+        </div>
+
+        <div class="reprovado" id="Reprovado">
+            <img src="propriedades/img/reprovado.jpeg" alt="Reprovado">
+        </div>
+        
+        <div class="Média">
+            <button onclick="CalcularMedia()" type="submit" id="button"> Calcular</button>
+        </div>
+        
+    </div>
+</body>
+<script src="propriedades/js/function.js"></script>
+</html>

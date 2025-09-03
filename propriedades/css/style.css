@@ -1,0 +1,66 @@
+@charset "UTF-8";
+
+.container{
+    text-align: center;
+    background-color: rgb(81, 155, 165);
+    padding: 10px;
+    
+}
+
+h1{
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.calculadora{
+    width: 150px;
+    padding: 25px;
+}
+
+.valores{
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+::placeholder{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+    border-radius: 500px;
+    border-color: black;
+
+}
+
+.Resultado{
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.aprovado{
+    margin:auto;
+    display: none;
+    width: 150px;
+    text-align: center;
+
+}
+
+.reprovado{
+    margin:auto;
+    display: none;
+    width: 150px;
+    text-align: center;
+}
+
+#button{
+    color:black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 25px;
+    margin: auto;
+}
+
